@@ -1,0 +1,13 @@
+# Ignore all models
+models/saved_models/*.pkl
+
+# Ignore data
+data/processed/*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+venv/

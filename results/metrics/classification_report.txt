@@ -1,0 +1,164 @@
+Model: Random Forest
+============================================================
+
+Accuracy:  0.8953
+Precision: 0.8979
+Recall:    0.8953
+F1-Score:  0.8877
+
+                                                                 precision    recall  f1-score   support
+
+                                    Assistant Company Secretary       1.00      1.00      1.00         4
+                                  COMMERCIAL PROPERTY SOLICITOR       1.00      0.75      0.86        12
+                                                    CONVEYANCER       1.00      0.33      0.50         9
+                                         CONVEYANCING PARALEGAL       0.75      0.86      0.80         7
+                                         CONVEYANCING SOLICITOR       0.75      0.43      0.55         7
+                        Career Paralegal- Intellectual Property       1.00      1.00      1.00         4
+                                            Childcare Paralegal       1.00      1.00      1.00         4
+                                     Civil Litigation Paralegal       1.00      0.83      0.91         6
+                                  Clinical Negligence Paralegal       0.90      1.00      0.95         9
+                                  Clinical Negligence Solicitor       0.89      1.00      0.94         8
+                                     Commercial Legal Secretary       1.00      1.00      1.00        15
+                                  Commercial Litigation Partner       1.00      0.75      0.86         4
+                                Commercial Litigation Solicitor       0.80      0.89      0.84         9
+                                     Commercial Property Lawyer       0.78      0.78      0.78         9
+                            Commercial Property Legal Assistant       1.00      1.00      1.00         4
+                            Commercial Property Legal Secretary       0.96      1.00      0.98        22
+                                  Commercial Property Paralegal       1.00      0.97      0.99        34
+                                    Commercial Property Partner       1.00      1.00      1.00         7
+                                  Commercial Property Solicitor       0.77      0.87      0.82        23
+                Commercial Property Solicitor / Legal Executive       1.00      1.00      1.00         6
+               Commercial Property Solicitor or Legal Executive       1.00      1.00      1.00         6
+                                           Commercial Solicitor       0.83      1.00      0.91         5
+                              Commercial Solicitor - Consultant       1.00      1.00      1.00         4
+                        Commercial Solicitor or Legal Executive       1.00      1.00      1.00         4
+                           Commercial Solicitor/Legal Executive       1.00      1.00      1.00         4
+                                              Company Secretary       1.00      1.00      1.00         7
+                                         Construction Paralegal       1.00      1.00      1.00         5
+                                           Consultant Solicitor       0.33      1.00      0.50         4
+                                  Contentious Probate Solicitor       1.00      1.00      1.00         4
+                                                    Conveyancer       1.00      0.50      0.67         6
+                                         Conveyancing Assistant       0.82      1.00      0.90         9
+                                   Conveyancing Legal Assistant       1.00      1.00      1.00        16
+                                   Conveyancing Legal Secretary       1.00      0.95      0.98        22
+                                         Conveyancing Paralegal       0.95      0.87      0.91        23
+                                 Conveyancing Partner Designate       1.00      1.00      1.00         4
+                                            Corporate Paralegal       1.00      1.00      1.00        15
+                                            Corporate Solicitor       1.00      1.00      1.00         9
+                                  Court of Protection Paralegal       1.00      1.00      1.00         6
+                                    Credit Hire Legal Assistant       1.00      1.00      1.00         3
+                                          Credit Hire Paralegal       1.00      1.00      1.00         4
+                      Defendant EL/PL Paralegal/Legal Executive       1.00      1.00      1.00         4
+                                      Defendant Motor Paralegal       1.00      1.00      1.00         4
+                Defendant Professional Indemnity Claims Handler       1.00      1.00      1.00         5
+                                         EL/PL Portal Paralegal       1.00      1.00      1.00         7
+                                           EMPLOYMENT SOLICITOR       1.00      0.83      0.91         6
+                                              Employment Lawyer       1.00      0.50      0.67         4
+                                           Employment Paralegal       1.00      1.00      1.00         8
+                                           Employment Solicitor       0.82      1.00      0.90        14
+                        Employment Solicitor or Legal Executive       1.00      1.00      1.00         5
+                           Employment Solicitor/Legal Executive       1.00      1.00      1.00         6
+                           Entrepreneurial Consultant Solicitor       0.00      0.00      0.00         4
+                                               FAMILY SOLICITOR       1.00      0.90      0.95        10
+                                                  Family Lawyer       0.80      0.67      0.73         6
+                                         Family Legal Executive       1.00      1.00      1.00         6
+                                         Family Legal Secretary       0.95      1.00      0.97        18
+                                               Family Paralegal       1.00      1.00      1.00        22
+                                               Family Solicitor       0.82      0.95      0.88        19
+                                  Family Solicitor - Consultant       1.00      1.00      1.00         4
+                             Family Solicitor / Legal Executive       1.00      0.75      0.86         8
+                            Family Solicitor or Legal Executive       1.00      0.75      0.86         8
+                               Family Solicitor/Legal Executive       0.85      1.00      0.92        22
+                                 First Response Legal Assistant       1.00      1.00      1.00         4
+                                          Float Legal Secretary       0.89      1.00      0.94         8
+                            Homeworking Residential Conveyancer       1.00      0.75      0.86         4
+                                              Housing Paralegal       1.00      1.00      1.00         5
+                                           Insolvency Solicitor       1.00      1.00      1.00         4
+                              Junior Legal Secretary- Insurance       1.00      1.00      1.00         5
+                                            LEGAL ADMINISTRATOR       1.00      1.00      1.00         4
+                                                LEGAL ASSISTANT       0.62      0.71      0.67         7
+                                                  LEGAL CASHIER       1.00      0.86      0.92         7
+                                                       LEGAL PA       1.00      0.50      0.67         4
+                                                LEGAL SECRETARY       0.81      0.95      0.88        22
+                                           LITIGATION SOLICITOR       0.80      0.80      0.80         5
+                                            Law Costs Draftsman       1.00      1.00      1.00         8
+Law Firm Partner with Client following for Consultant Solicitor       0.00      0.00      0.00         4
+                                                   Law Graduate       1.00      1.00      1.00         4
+        Law Graduate- Litigation &amp; Disputes (Non qualified)       1.00      1.00      1.00         4
+                              Law Graduate- Tax (Non qualified)       1.00      1.00      1.00         4
+                                 Legal Administration Assistant       1.00      1.00      1.00         8
+                                            Legal Administrator       1.00      1.00      1.00        12
+                                                Legal Assistant       1.00      0.20      0.33         5
+                                                  Legal Cashier       0.96      0.96      0.96        24
+                                                  Legal Counsel       0.75      0.90      0.82        10
+                          Legal Counsel - Construction Disputes       1.00      1.00      1.00         5
+                                       Legal Counsel - Property       1.00      1.00      1.00         5
+                                                       Legal PA       1.00      1.00      1.00         8
+                                                Legal Secretary       0.85      0.90      0.88        31
+                     Legal Secretary with some paralegal duties       1.00      1.00      1.00         5
+                                    Legal Secretary- Litigation       1.00      1.00      1.00         9
+                                  Legal/ Corporate Receptionist       1.00      1.00      1.00         4
+                                           Licensed Conveyancer       1.00      0.80      0.89         5
+                               Licensed Residential Conveyancer       1.00      1.00      1.00         4
+                                     Litigation Legal Secretary       1.00      1.00      1.00         5
+                                           Litigation Paralegal       0.83      0.83      0.83         6
+                                           Litigation Solicitor       0.50      0.20      0.29         5
+                           Litigation Solicitor/Legal Executive       1.00      1.00      1.00         3
+                         NQ Family Solicitor or Legal Executive       1.00      1.00      1.00         4
+                                          New Build Conveyancer       1.00      1.00      1.00         6
+                                                      PARALEGAL       0.91      0.77      0.83        13
+                                          PRIVATE CLIENT LAWYER       1.00      0.43      0.60         7
+                                       PRIVATE CLIENT PARALEGAL       1.00      0.25      0.40         4
+                                       PRIVATE CLIENT SOLICITOR       0.58      0.95      0.72        19
+                                                      Paralegal       0.50      0.57      0.53         7
+                            Personal Injury Legal Administrator       1.00      1.00      1.00         4
+                                Personal Injury Legal Assistant       1.00      1.00      1.00         4
+                                      Personal Injury Paralegal       0.91      0.91      0.91        11
+                          Private Client - Consultant Solicitor       1.00      1.00      1.00         4
+                                          Private Client Lawyer       0.75      0.33      0.46         9
+                                 Private Client Legal Secretary       1.00      0.93      0.96        29
+                                       Private Client Paralegal       0.91      1.00      0.95        40
+                                         Private Client Partner       0.83      0.83      0.83         6
+                                       Private Client Solicitor       0.71      0.77      0.74        31
+                     Private Client Solicitor / Legal Executive       0.85      0.73      0.79        15
+                    Private Client Solicitor or Legal Executive       0.93      0.96      0.95        27
+                       Private Client Solicitor/Legal Executive       0.81      0.85      0.83        20
+                                       Property Legal Secretary       0.91      0.91      0.91        11
+                                  Property Litigation Paralegal       1.00      0.88      0.93         8
+                                  Property Litigation Solicitor       0.60      0.86      0.71         7
+                                             Property Paralegal       0.76      0.93      0.84        14
+                                        RESIDENTIAL CONVEYANCER       0.62      0.80      0.70        10
+                                 RESIDENTIAL PROPERTY SOLICITOR       0.67      0.50      0.57         4
+                                                  RTA Paralegal       1.00      1.00      1.00        12
+                                           RTA Portal Paralegal       1.00      1.00      1.00        20
+                                    Real Estate Legal Secretary       1.00      1.00      1.00        10
+                                          Real Estate Paralegal       1.00      1.00      1.00         5
+                                           Recoveries Paralegal       1.00      1.00      1.00         4
+                   Regulatory, Senior Associate/Special counsel       1.00      1.00      1.00         5
+                                         Remortgage Conveyancer       1.00      1.00      1.00         4
+                                        Residential Conveyancer       0.85      0.98      0.91       143
+                            Residential Conveyancing Fee Earner       0.60      0.50      0.55         6
+                       Residential Conveyancing Legal Secretary       1.00      0.80      0.89         5
+                             Residential Conveyancing Paralegal       0.92      0.79      0.85        29
+                             Residential Conveyancing Solicitor       0.62      0.62      0.62         8
+                               Residential Property Conveyancer       1.00      1.00      1.00         7
+                                    Residential Property Lawyer       1.00      0.56      0.71         9
+                           Residential Property Legal Secretary       1.00      0.67      0.80         6
+                                 Residential Property Paralegal       1.00      0.75      0.86         8
+                                 Residential Property Solicitor       0.60      0.38      0.46         8
+              Residential Property Solicitor or Legal Executive       1.00      1.00      1.00        19
+                                                      SOLICITOR       0.00      0.00      0.00         7
+              Senior Associate/Special Counsel,Privacy,8-15 PQE       1.00      1.00      1.00         7
+                                     Senior Competition Counsel       1.00      1.00      1.00         4
+                                     Senior Law Costs Draftsman       1.00      1.00      1.00         4
+                                           Senior Legal Counsel       0.83      1.00      0.91         5
+                            Senior Legal Recruitment Consultant       1.00      1.00      1.00         4
+                Senior Private Client Solicitor/Legal Executive       1.00      1.00      1.00         4
+                                 Senior Residential Conveyancer       1.00      1.00      1.00         8
+          Trainee Electronics &amp; Engineering Patent Attorney       1.00      1.00      1.00         4
+                                              Trainee Paralegal       1.00      1.00      1.00         4
+                                              Training Contract       0.86      0.86      0.86         7
+
+                                                       accuracy                           0.90      1490
+                                                      macro avg       0.91      0.87      0.88      1490
+                                                   weighted avg       0.90      0.90      0.89      1490
